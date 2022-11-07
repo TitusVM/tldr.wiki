@@ -12,4 +12,5 @@
 
 
 ![image](https://user-images.githubusercontent.com/114073517/200254029-fd8074f9-dac8-4771-8a2c-4c5e2e7aa20f.png)
-<br>_Copyright HE-ARC, all rights reserved_
+<br>
+_Copyright HE-ARC, all rights reserved_
