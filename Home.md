@@ -14,3 +14,4 @@
 - [KPI, Checklists, Test PA](https://github.com/TitusVM/tldr/files/10488577/TLDR_TitusAbele.xlsx)
 - [CI/CD](https://github.com/TitusVM/tldr/files/10488607/cicd_TitusAbele.pdf)
 
+![image](https://user-images.githubusercontent.com/114073517/214270113-1e431b11-3309-425e-bab9-48a00b1e5d15.png)
