@@ -1,10 +1,10 @@
 ## Analyse
 - [Cahier des Charges](Cahier-des-charges)
 
-## Réalisation
-- [Exécutable]()
-- [Limitations et perspectives](Limitations-et-perspectives)
+## Rendu
+- [Rapport]()
+- [Code source]()
+- [Readme](https://github.com/TitusVM/tldr/blob/main/README.md)
 
 ## Présentation
 - [Slides](https://mega.nz/file/HodCHIRK#odt0ibllpVGf9LMpJM0AImVlNcK79uHbYZF8c8dn92w)
-- [Vidéo de démonstration](https://www.youtube.com/watch?v=M6C3DbPtj5U&ab_channel=Frostybite01)
