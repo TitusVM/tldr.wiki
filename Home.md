@@ -2,8 +2,8 @@
 - [Cahier des Charges](Cahier-des-charges)
 
 ## Rendu
-- [Rapport]()
-- [Code source]()
+- [Rapport](https://github.com/TitusVM/tldr/files/10530398/rapportTLDR_TitusAbele.pdf)
+- [Code source](https://github.com/TitusVM/tldr/releases/tag/v0.9.0)
 - [Readme](https://github.com/TitusVM/tldr/blob/main/README.md)
 
 ## Présentation
